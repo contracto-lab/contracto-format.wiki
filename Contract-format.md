@@ -20,7 +20,18 @@
 
 ####`request.http_method` 
 
-Possible values: `"get"`, `"post"`, `"put"`, `"patch"`, `"delete"`, `"options"`.
+Possible values: `"get"`, `"post"`, `"put"`, `"patch"`, `"delete"`, `"options"`. Case insensitive.
+Example:
+
+```javascript
+  {
+    "request": {
+      "http_method": "delete",
+      // ...
+    },
+    // ...
+  }
+```
 
 <br>
 ####`request.path`
