@@ -27,21 +27,31 @@ Example:
 ```javascript
   {
     "request": {
-      "http_method": "delete", // ...
-    }, // ...
+      "http_method": "delete"
+    }
   }
 ```
 
 <br>
 ####`request.path`
 
-URI pattern. Starts with `/`. Examples: 
+URI pattern. Starts with `/`. Example values: 
 - `/users`
 - `/users/:id`
 - `/users/:id/posts`
 - `/users/:id/posts/:post_id`.
 
 Sending request to `/users/2/posts/33` means that `id` parameter equals `2` and `post_id` equals `33`.
+
+Example:
+
+```javascript
+  {
+    "request": {
+      "path": "/users/:id/posts"
+    }
+  }
+```
 
 <br>
 ####`request.responses`
