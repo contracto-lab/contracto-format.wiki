@@ -106,11 +106,11 @@ Example:
 }
 ```
 
-Requests with following URI meet parameters criteria above:
+Requests with following URI meet criteria above:
 - `/users/John?page=2` 
 - `/users/John?page=2&per_page=50`
 
-Requests with following URI __do not__ meet parameters criteria above:
+Requests with following URI __do not__ meet criteria above:
 - `/users/John?page=3`
 - `/users?search=John&page=2`
 - `/posts/John?page=2`
