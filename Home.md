@@ -2,4 +2,4 @@ What is __Contract__? Contract is a repository which:
 
 - Is downloadable for all who wants to use it.
 - Contains one or more `*.con.json` file(s). Contract itself is described in these files.
-- All `*.con.json` files have format described in [here](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format)
+- All `*.con.json` files have format described [here](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format).
