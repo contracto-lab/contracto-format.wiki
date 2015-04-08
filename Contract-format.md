@@ -1,7 +1,7 @@
 ```javascript
   {
     "request": {
-      "http_method": string,
+      "http_method": [string](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requesthttp_method),
       "path": string
     },
     "responses": [
