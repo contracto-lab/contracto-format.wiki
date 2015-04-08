@@ -1,34 +1,17 @@
 ```javascript
   {
     "request": {
-      "http_method": "get",
-      "path": "/users/:id"
+      "http_method": string,
+      "path": string
     },
     "responses": [
       {
         "request": {
-          "headers": {
-            "Content-Type": "application/json"
-          },
-          "params": {
-            "id": 1
-          }
+          "headers": Headers object,
+          "params": Params object
         },
         "response": {
-          "body_path": "/users/1.json"
-        }
-      },
-      {
-        "request": {
-          "headers": {
-            "Content-Type": "application/json"
-          },
-          "params": {
-            "id": 2
-          }
-        },
-        "response": {
-          "body_path": "/users/2.json"
+          "body_path": string
         }
       }
     ]
@@ -49,3 +32,18 @@ URI pattern. Starts with `/`. Examples:
 - `/users/:id/posts/:post_id`.
 
 Sending request to `/users/2/posts/33` means that `id` parameter equals `2` and `post_id` equals `33`.
+
+<br>
+####`request.responses`
+
+List of Response objects
+
+<br>
+####`request.responses.response.request.headers`
+
+Object with HTTP request headers. Response will be served only if HTTP request contains each header this object also contains. Example:
+```javascript
+{
+  "Content-Type": "application/json"
+}
+```
