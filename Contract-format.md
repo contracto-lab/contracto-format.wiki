@@ -35,11 +35,12 @@
   }
 ```
 
-* `request.http_method` 
+####`request.http_method` 
 
 Possible values: `"get"`, `"post"`, `"put"`, `"patch"`, `"delete"`, `"options"`.
 
-* `request.path`
+</br>
+####`request.path`
 
 URI pattern. Starts with `/`. Examples: 
 - `/users`
