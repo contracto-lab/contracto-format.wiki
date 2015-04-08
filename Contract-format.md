@@ -86,22 +86,17 @@ Object with request params. Response will be served only if HTTP request contain
 
 
 ```javascript
-  {
-    "request": {
-      // ...
-      "path": "/users/:search"
-    },
-    "responses": [
-      {
-        "request": {
-          "parameters": {
-            "search": "John",
-            "page": 2
-          }
-        },
-        // ...
+{
+  "responses": [
+    {
+      "request": {
+        "parameters": {
+          "search": "John",
+          "page": 2
+        }
       }
-    ]
-  }
+    }
+  ]
+}
 ```
 request to `/users/John?page=2` will meet parameters criteria.
