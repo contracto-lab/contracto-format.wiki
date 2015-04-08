@@ -39,7 +39,7 @@ Sending request to `/users/2/posts/33` means that `id` parameter equals `2` and 
 List of [Response objects](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesresponserequestheaders).
 
 <br>
-####`request.responses.response.request.headers`
+####`request.responses[].request.headers`
 
 Object with HTTP request headers. Response will be served only if HTTP request contains each header this object also contains. Example:
 ```javascript
@@ -47,3 +47,29 @@ Object with HTTP request headers. Response will be served only if HTTP request c
   "Content-Type": "application/json"
 }
 ```
+
+####`request.responses[].request.params`
+
+Object with request params. Response will be served only if HTTP request contains each param this object also contains. Example:
+
+
+```javascript
+  {
+    "request": {
+      // ...
+      "path": "/users/:search"
+    },
+    "responses": [
+      {
+        "request": {
+          "parameters": {
+            "search": "John",
+            "page": 2
+          }
+        },
+        // ...
+      }
+    ]
+  }
+```
+request to `/users/John?page=2` will meet parameters criteria.
