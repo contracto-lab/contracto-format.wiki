@@ -61,10 +61,21 @@ List of [Response objects](https://github.com/kv109/contracto_sample-contract/wi
 <br>
 ####`request.responses[].request.headers`
 
-Object with HTTP request headers. Response will be served only if HTTP request contains each header this object also contains. Example:
+Object with HTTP request headers. Response will be served only if HTTP request contains each header this object also contains. 
+
+Example:
+
 ```javascript
 {
-  "Content-Type": "application/json"
+  "responses": [
+    {
+      "request": {
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      }
+    }
+  ]
 }
 ```
 
