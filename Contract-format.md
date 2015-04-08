@@ -39,7 +39,7 @@
 
 Possible values: `"get"`, `"post"`, `"put"`, `"patch"`, `"delete"`, `"options"`.
 
-</br>
+<br>
 ####`request.path`
 
 URI pattern. Starts with `/`. Examples: 
