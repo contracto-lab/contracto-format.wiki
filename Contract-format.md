@@ -36,4 +36,5 @@
 ```
 
 * `request.http_method` 
+
 Possible values: `"get"`, `"post"`, `"put"`, `"patch"`, `"delete"`, `"options"`.
