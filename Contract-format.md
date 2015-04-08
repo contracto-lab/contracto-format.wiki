@@ -41,4 +41,10 @@ Possible values: `"get"`, `"post"`, `"put"`, `"patch"`, `"delete"`, `"options"`.
 
 * `request.path`
 
-URI pattern. Starts with `/`. Examples: `/users`, `/users/:id`, `/users/:id/posts`, `/users/:id/posts/:post_id`. `:id` and `:post_id` will be understood as `id` and `post_id` parameters. Request with following url `/users/2/posts/44` means that `id` parameter will be equal `2`, and `post_id` = `44`.
+URI pattern. Starts with `/`. Examples: 
+- `/users`
+- `/users/:id`
+- `/users/:id/posts`
+- `/users/:id/posts/:post_id`.
+
+`:id` and `:post_id` will be understood as `id` and `post_id` parameters. Request with following url `/users/2/posts/44` means that `id` parameter will be equal `2`, and `post_id` = `44`.
