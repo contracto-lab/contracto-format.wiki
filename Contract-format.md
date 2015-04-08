@@ -47,4 +47,4 @@ URI pattern. Starts with `/`. Examples:
 - `/users/:id/posts`
 - `/users/:id/posts/:post_id`.
 
-`:id` and `:post_id` will be understood as `id` and `post_id` parameters. Request with following url `/users/2/posts/44` means that `id` parameter will be equal `2`, and `post_id` = `44`.
+Sending request to `/users/2/posts/33` means that `id` parameter equals `2` and `post_id` equals `33`.
