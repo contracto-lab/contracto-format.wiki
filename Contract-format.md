@@ -88,15 +88,6 @@ Object with request params. Response will be served only if HTTP request contain
 
 Example:
 
-Following requests __will__ meet parameters criteria below:
-- `/users/John?page=2` 
-- `/users/John?page=2&per_page=50`
-
-Following requests __won't__ meet parameters criteria below:
-- `/users/John?page=3`
-- `/users?search=John&page=2`
-- `/posts/John?page=2`
-
 ```javascript
 {
   "request": {
@@ -114,3 +105,12 @@ Following requests __won't__ meet parameters criteria below:
   ]
 }
 ```
+
+Requests with following URI __will__ meet parameters criteria above:
+- `/users/John?page=2` 
+- `/users/John?page=2&per_page=50`
+
+Requests with following URI __won't__ meet parameters criteria above:
+- `/users/John?page=3`
+- `/users?search=John&page=2`
+- `/posts/John?page=2`
