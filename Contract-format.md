@@ -48,6 +48,7 @@ Object with HTTP request headers. Response will be served only if HTTP request c
 }
 ```
 
+<br>
 ####`request.responses[].request.params`
 
 Object with request params. Response will be served only if HTTP request contains each param this object also contains. Example:
