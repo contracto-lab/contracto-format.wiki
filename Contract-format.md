@@ -36,7 +36,7 @@ Sending request to `/users/2/posts/33` means that `id` parameter equals `2` and 
 <br>
 ####`request.responses`
 
-List of [Response objects](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesresponserequestheaders).
+List of [Response objects](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesrequestheaders).
 
 <br>
 ####`request.responses[].request.headers`
