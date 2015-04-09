@@ -63,7 +63,7 @@ _list of [Response objects](https://github.com/kv109/contracto_sample-contract/w
 
 <br>
 ####`request.responses[]`
-_object, required keys: response, optional keys: [request](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesrequest)_
+_object, required keys: [response](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesresponse), optional keys: [request](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesrequest)_
 
 Response object.
 
