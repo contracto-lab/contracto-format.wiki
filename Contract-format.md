@@ -59,13 +59,17 @@ Example:
 
 <br>
 ####`request.responses`
-_list of [Response objects](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesrequestheaders)_
+_list of [Response objects](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponses-1)_
 
 <br>
 ####`request.responses[]`
-_object_, required keys: `request`, `response`, no optional keys.
+_object, required keys: `response`, optional keys: `request`_
 
 Response object
+
+<br>
+####`request.responses[].request`
+_object, optional keys: `headers`, `params`_
 
 <br>
 ####`request.responses[].request.headers`
