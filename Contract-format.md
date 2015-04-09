@@ -20,9 +20,10 @@
   }
 ```
 
-####`request.http_method` 
+####`request.http_method`
+_string, case insensitive_
 
-Possible values: `"get"`, `"post"`, `"put"`, `"patch"`, `"delete"`, `"options"`. Case insensitive.
+Possible values: `"get"`, `"post"`, `"put"`, `"patch"`, `"delete"`, `"options"`.
 
 Example:
 
@@ -36,14 +37,15 @@ Example:
 
 <br>
 ####`request.path`
+_string, case sensitive, starts with `/`_
 
-URI pattern. Starts with `/`. Example values: 
+URI pattern. Example values: 
 - `/users`
 - `/users/:id`
 - `/users/:id/posts`
 - `/users/:id/posts/:post_id`.
 
-Sending request to `/users/2/posts/33` means that `id` parameter equals `2` and `post_id` equals `33`.
+If `path` is `/users/:id/posts/:post_id`, sending request to `/users/2/posts/33` means that `id` parameter equals `2` and `post_id` parameter equals `33`.
 
 Example:
 
@@ -57,11 +59,11 @@ Example:
 
 <br>
 ####`request.responses`
-
-List of [Response objects](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesrequestheaders).
+_list of [Response objects](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesrequestheaders)_
 
 <br>
 ####`request.responses[].request.headers`
+_object_
 
 Object with HTTP request headers. Response will be served only if HTTP request contains each header this object also contains. 
 
@@ -83,6 +85,7 @@ Example:
 
 <br>
 ####`request.responses[].request.params`
+_object_
 
 Object with request params. Response will be served only if HTTP request contains each param this object also contains. 
 
