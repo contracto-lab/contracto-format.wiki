@@ -94,6 +94,10 @@ Example:
 ```
 
 <br>
+####`request.responses[].request`
+_object_
+
+<br>
 ####`request.responses[].request.params`
 _object_
 
