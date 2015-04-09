@@ -11,8 +11,8 @@
     "responses": [
       {
         "request": {
-          "headers": Headers object,
-          "params": Params object
+          "headers": object,
+          "params": object
         },
         "response": {
           "body_path": string
