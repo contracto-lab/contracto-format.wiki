@@ -1,5 +1,7 @@
 # IN PROGRESS
 
+## Contract schema
+
 ```javascript
   {
     "request": {
