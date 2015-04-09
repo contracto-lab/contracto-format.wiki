@@ -63,13 +63,19 @@ _list of [Response objects](https://github.com/kv109/contracto_sample-contract/w
 
 <br>
 ####`request.responses[]`
-_object, required keys: `response`, optional keys: `request`_
+_object, required keys: response, optional keys: [request](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesrequest)_
 
 Response object.
 
 <br>
+####`request.responses[].response`
+_object, optional keys: body, body_path_
+
+One of optional keys must be present.
+
+<br>
 ####`request.responses[].request`
-_object, optional keys: `headers`, `params`_
+_object, optional keys: headers, params_
 
 <br>
 ####`request.responses[].request.headers`
