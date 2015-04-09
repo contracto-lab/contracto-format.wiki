@@ -62,6 +62,12 @@ Example:
 _list of [Response objects](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesrequestheaders)_
 
 <br>
+####`request.responses[]`
+_object_, required keys: `request`, `response`, no optional keys.
+
+Response object
+
+<br>
 ####`request.responses[].request.headers`
 _object_
 
