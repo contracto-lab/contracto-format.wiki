@@ -22,6 +22,8 @@
   }
 ```
 
+## Description
+
 ####`request.http_method`
 _string, case insensitive_
 
@@ -62,6 +64,8 @@ Example:
 <br>
 ####`request.responses`
 _list of [Response objects](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponses-1)_
+
+List of possible responses. Which response will be returned depends on [request.responses[].request](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesrequest).
 
 <br>
 ####`request.responses[]`
