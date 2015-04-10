@@ -80,6 +80,24 @@ _object, optional keys: body, body_path_
 One of optional keys must be present.
 
 <br>
+####`request.responses[].response.body_path`
+_string, starts with `/`_
+
+Path to file with response body. Content of this file will be returned as a server response. Path is absolute, so `/users/1.json` means `{dir_with_your_contract_repository}/users/1.json`.
+
+```javascript
+{
+  "responses": [
+    {
+      "response": {
+        "body_path": "/users/1.json"
+      }
+    }
+  ]
+}
+```
+
+<br>
 ####`request.responses[].request`
 _object, optional keys: headers, params_
 
