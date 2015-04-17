@@ -11,7 +11,7 @@ Contract is a git repository which:
 ```javascript
   {
     "request": {
-      "http_method": string,    // GET, POST...
+      "http_method": string,    // GET, POST, ...
       "path": string            // /users/:id/notes
     },
     "responses": [
