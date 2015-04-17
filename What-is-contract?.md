@@ -1,6 +1,6 @@
 *IN PROGRESS*
 
-Contract is a repository which:
+Contract is a git repository which:
 
 - Is downloadable for all who wants to use it.
 - Contains one or more `*.con.json` file(s). Contract itself is described in these files.
@@ -28,7 +28,7 @@ Contract is a repository which:
   }
 ```
 
-## Description
+## Schema description
 
 ####`request.http_method`
 _string, case insensitive_
