@@ -3,18 +3,20 @@
 Contract is a git repository which:
 
 - Is downloadable for all who wants to use it.
-- Contains one or more `*.con.json` file(s). Contract itself is described in these files.
-- All `*.con.json` files have format described below.
+- Contains one or more `*.contract.json` file(s). Contract itself is described in these files.
+- All `*.contract.json` files have format described below.
 
 ## Contract schema
 
 ```javascript
   {
-    "request": {
-      "http_method": string,    // GET, POST, ...
-      "path": string            // /users/:id/notes
+    "schema": {
+      "request": {
+        "method": string,    // GET, POST, ...
+        "path": string            // /users/:id/notes
+      }
     },
-    "responses": [
+    "examples": [
       {
         "request": {
           "headers": object,    // { "Content-Type": "application/json" }
@@ -30,7 +32,7 @@ Contract is a git repository which:
 
 ## Schema description
 
-####`request.http_method`
+####`schema.request.method`
 _string, case insensitive_
 
 Possible values: `"get"`, `"post"`, `"put"`, `"patch"`, `"delete"`, `"options"`.
@@ -39,14 +41,16 @@ Example:
 
 ```javascript
   {
-    "request": {
-      "http_method": "delete"
+    "schema": {
+      "request": {
+        "http_method": "delete"
+      }
     }
   }
 ```
 
 <br>
-####`request.path`
+####`schema.request.path`
 _string, case sensitive, starts with `/`_
 
 URI pattern. Example values: 
@@ -61,39 +65,41 @@ Example:
 
 ```javascript
   {
-    "request": {
-      "path": "/users/:id/posts"
+    "schema": {
+      "request": {
+        "path": "/users/:id/posts"
+      }
     }
   }
 ```
 
 <br>
-####`request.responses`
+####`examples`
 _list of [Response objects](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponses-1)_
 
 List of possible responses. Which response will be returned depends on [request.responses[].request](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesrequest). Response will be returned only if request meets criteria described in [request.responses[].request](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesrequest).
 
 <br>
-####`request.responses[]`
+####`examples[]`
 _object, required keys: [response](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesresponse), optional keys: [request](https://github.com/kv109/contracto_sample-contract/wiki/Contract-format#requestresponsesrequest)_
 
 Response object.
 
 <br>
-####`request.responses[].response`
+####`examples[].response`
 _object, optional keys: body, body_path_
 
 One of optional keys must be present.
 
 <br>
-####`request.responses[].response.body_path`
+####`examples[].response.body_path`
 _string, starts with `/`_
 
 Path to file with response body. Content of this file will be returned as a server response. Path is absolute, so `/users/1.json` means `{dir_with_your_contract_repository}/users/1.json`.
 
 ```javascript
 {
-  "responses": [
+  "examples": [
     {
       "response": {
         "body_path": "/users/1.json"
@@ -104,11 +110,11 @@ Path to file with response body. Content of this file will be returned as a serv
 ```
 
 <br>
-####`request.responses[].request`
+####`examples[].request`
 _object, optional keys: headers, params_
 
 <br>
-####`request.responses[].request.headers`
+####`examples[].request.headers`
 _object_
 
 Object with HTTP request headers. Response will be served only if HTTP request contains each header this object also contains. 
@@ -117,7 +123,7 @@ Example:
 
 ```javascript
 {
-  "responses": [
+  "examples": [
     {
       "request": {
         "headers": {
@@ -130,7 +136,7 @@ Example:
 ```
 
 <br>
-####`request.responses[].request.params`
+####`examples[].request.params`
 _object_
 
 Object with request params. Response will be served only if HTTP request contains each param this object also contains. 
@@ -139,13 +145,15 @@ Example:
 
 ```javascript
 {
-  "request": {
-    "path": "/users"
+  "schema": {
+    "request": {
+      "path": "/users"
+    }
   },
-  "responses": [
+  "examples": [
     {
       "request": {
-        "parameters": {
+        "params": {
           "search": "John",
           "page": 2
         }
