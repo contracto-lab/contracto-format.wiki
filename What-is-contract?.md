@@ -43,7 +43,7 @@ Example:
   {
     "schema": {
       "request": {
-        "http_method": "delete"
+        "method": "delete"
       }
     }
   }
