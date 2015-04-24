@@ -56,8 +56,10 @@ _string, case sensitive, starts with `/`_
 URI pattern. Example values: 
 - `/users`
 - `/users/:id`
+- `/users/{id}`
 - `/users/:id/posts`
-- `/users/:id/posts/:post_id`.
+- `/users/:id/posts/:post_id`
+- `/users/{lang}_dictionary/items`.
 
 If `path` is `/users/:id/posts/:post_id`, sending request to `/users/2/posts/33` means that `id` parameter equals `2` and `post_id` parameter equals `33`.
 
