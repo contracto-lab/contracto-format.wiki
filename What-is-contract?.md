@@ -12,8 +12,8 @@ Contract is a git repository which:
   {
     "schema": {
       "request": {
-        "method": string,    // GET, POST, ...
-        "path": string            // /users/:id/notes
+        "method": string,       // GET, POST, ...
+        "path": string          // /users/:id/notes
       }
     },
     "examples": [
